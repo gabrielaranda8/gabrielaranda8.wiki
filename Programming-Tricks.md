@@ -19,3 +19,7 @@
 - Podes ver las carpetas que hay en tu actual directorio
 ### consola: `ls`
 ### output: ` Desktop Music R VideosDocuments gabi Pictures Templates Downloads  `
+
+## cd ..
+- Volves a la carpeta anterior del directorio
+### consola: `cd ..`

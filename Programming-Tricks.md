@@ -33,3 +33,6 @@
 - Si tenes una variable con un numero (`iteraciones = 1`) y luego queres sumarle 1 a esa variable
 ### Mala practica: `iteraciones = iteraciones + 1`
 ### Buena practica: ` iteraciones += 1`
+
+# Docker Basic Commands
+- https://docs.docker.com/engine/reference/commandline/docker/

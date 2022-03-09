@@ -6,5 +6,16 @@
 # Linux Basic Commands
 ## pwd
 - Podes ver en que carpeta estas parado
-### consola: `cd:pwd`
+### consola: `pwd`
 ### output: ` /home/garanda`
+
+## cd
+- Navegar a otro directorio
+### consola: `cd /home/garanda/Desktop`
+- Ir a una carpeta dentro del directorio(ej: quiero llegar a Desktop estando actualmente en home/garanda)
+### consola: `cd Desktop`
+
+## ls
+- Podes ver las carpetas que hay en tu actual directorio
+### consola: `ls`
+### output: ` Desktop Music R VideosDocuments gabi Pictures Templates Downloads  `

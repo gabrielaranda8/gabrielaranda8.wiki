@@ -24,6 +24,10 @@
 - Volves a la carpeta anterior del directorio
 ### consola: `cd ..`
 
+## source
+- Lo usamos para abrir un archivo, opcionalmente podemos pasarle un argumento
+### consola: `source requirements`
+
 # Python Best Practices
 ## Sumando o restando a una misma variable
 - Si tenes una variable con un numero (`iteraciones = 1`) y luego queres sumarle 1 a esa variable

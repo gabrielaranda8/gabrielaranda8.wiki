@@ -1,0 +1,10 @@
+# Programming Tricks 
+## Soluciones a problemas, atajos y mas..
+
+![simuladores](https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABT2nuAIx1O-I_L91zM6Z74toUkDb4auLVwSTUvw_dceDZdKVOG-LWol_91pEcQ-WN3pAtv5e_wBuJumtwXRvPAgso2O3.jpg?r=460)
+
+# Linux Basic Commands
+## pwd
+- Podes ver en que carpeta estas parado
+### consola: `cd:pwd`
+### output: ` /home/garanda`

@@ -23,3 +23,9 @@
 ## cd ..
 - Volves a la carpeta anterior del directorio
 ### consola: `cd ..`
+
+# Python Best Practices
+## Sumando o restando a una misma variable
+- Si tenes una variable con un numero (`iteraciones = 1`) y luego queres sumarle 1 a esa variable
+### Mala practica: `iteraciones = iteraciones + 1`
+### Buena practica: ` iteraciones += 1`
